@@ -1,0 +1,6 @@
+node_modules/
+.env
+data/threads.json
+data/threads.json.tmp
+.DS_Store
+*.log
